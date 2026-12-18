@@ -11,8 +11,6 @@
     <a href="https://zeroone-os.github.io/website/wiki/">Wiki</a> ·
     <a href="https://t.me/onlydev_group">Telegram</a>
   </p>
-
-  <img src="https://raw.githubusercontent.com/ZeroOne-OS/.github/main/profile/assets/hero-mascot.webp" width="480" alt="ZeroOne's silver-haired anime mascot holding a phone">
 </div>
 
 ## Install and update
