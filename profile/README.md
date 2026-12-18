@@ -4,7 +4,7 @@
     <img src="https://raw.githubusercontent.com/ZeroOne-OS/.github/main/profile/assets/wordmark-light.webp" width="220" alt="ZeroOne OS">
   </picture>
 
-  <p><strong>An Android 17 ROM based on LineageOS</strong></p>
+  <p><strong>An Android ROM based on LineageOS</strong></p>
 
   <p>
     <a href="https://zeroone-os.github.io/website/download/"><strong>Download</strong></a> ·
@@ -39,7 +39,7 @@ Hardware-dependent features vary by device.
 
 | I want to… | Start here |
 | --- | --- |
-| Build ZeroOne OS | [Build guide](https://zeroone-os.github.io/website/wiki/build/) · [Android 17 manifest](https://github.com/ZeroOne-OS/android/tree/zero-17) |
+| Build ZeroOne OS | [Build guide](https://zeroone-os.github.io/website/wiki/build/) · [Android manifest](https://github.com/ZeroOne-OS/android/tree/zero-17) |
 | Bring up a device | [Device guide](https://zeroone-os.github.io/website/wiki/device-bringup/) · [Repository map](https://zeroone-os.github.io/website/wiki/repositories/) |
 | Send a change | [Contributing guide](https://zeroone-os.github.io/website/wiki/contributing/) |
 | Report a bug | [Bug reporting guide](https://zeroone-os.github.io/website/wiki/bug-reports/) |
