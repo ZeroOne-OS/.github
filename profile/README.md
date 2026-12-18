@@ -4,7 +4,7 @@
     <img src="https://raw.githubusercontent.com/ZeroOne-OS/.github/main/profile/assets/wordmark-light.webp" width="220" alt="ZeroOne OS">
   </picture>
 
-  <p><strong>An Android 17 ROM based on LineageOS 24.0</strong></p>
+  <p><strong>An Android 17 ROM based on LineageOS</strong></p>
 
   <p>
     <a href="https://zeroone-os.github.io/website/download/"><strong>Download</strong></a> ·
