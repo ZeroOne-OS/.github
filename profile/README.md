@@ -26,12 +26,32 @@ update feed and device changelogs.
 
 ## What's in ZeroOne OS
 
-- **Zero Lock Studio** lets you change the lock-screen clock and preview wallpaper depth effects.
-- **ZeroDolby** adds equalizer profiles and audio settings.
-- **ZeroEngine** provides per-app performance controls on supported devices.
-- **Cloax** lets you lock or hide apps and restrict some controls while the phone is locked.
+### Lock screen and system UI
 
-Hardware-dependent features vary by device.
+- **Zero Lock Studio** offers clock styles, live previews, and wallpaper depth effects processed on the device.
+- **Quick Settings** lets you change the tile layout and use separate panels for notifications and controls. System customization also includes fonts, icon packs, and status bar options.
+- **ZeroOne Hub** brings together customization options, boot animations, system tools, and device changelogs.
+
+### Home screen and multitasking
+
+- **Zero Launcher** includes resizable home-screen folders and app shortcuts.
+- **Floating windows** let you keep an app in a movable window and minimize it to Recents.
+- **Dual Apps** lets you run a separate copy of a supported app.
+
+### Privacy and built-in apps
+
+- **Cloax** includes a private space, App Lock, and options to hide apps. Lock-screen controls can also restrict access to Quick Settings and the power menu while the phone is locked.
+- **Zero App Suite** includes ZeroOne's own Phone, Messages, Contacts, and Gallery apps. Official builds also include Google Play services and the Play Store.
+
+### Performance, audio, and display
+
+- **ZeroEngine** provides per-app performance profiles and device-specific controls. Options such as refresh rate and charging controls depend on the hardware.
+- **ZeroDolby** offers equalizer profiles and audio settings. Dolby Vision, aptX Lossless, and LHDC availability depends on the device and connected hardware.
+- **Device features** can include Quick Tap, face unlock, and reverse charging. Check your device's release notes for what its build supports.
+
+### System updates
+
+- **System Updater** checks for newer official builds for your device. On devices with A/B updates, it installs the build to the inactive slot and switches slots when you restart.
 
 ## Build or contribute
 
