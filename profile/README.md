@@ -1,50 +1,53 @@
-# ZeroOne OS
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ZeroOne-OS/.github/main/profile/assets/wordmark-dark.webp">
+    <img src="https://raw.githubusercontent.com/ZeroOne-OS/.github/main/profile/assets/wordmark-light.webp" width="220" alt="ZeroOne OS">
+  </picture>
 
-ZeroOne OS is an Android 17 ROM based on LineageOS 24.0. It adds lock-screen
-customization, audio and performance controls, and its own Phone, Messages,
-Contacts, and Gallery apps. Some features depend on the device.
+  <p><strong>An Android 17 ROM based on LineageOS 24.0</strong></p>
 
-[Downloads](https://zeroone-os.github.io/website/download/) ·
-[Wiki](https://zeroone-os.github.io/website/wiki/) ·
-[Telegram](https://t.me/onlydev_group)
+  <p>
+    <a href="https://zeroone-os.github.io/website/download/"><strong>Download</strong></a> ·
+    <a href="https://zeroone-os.github.io/website/wiki/">Wiki</a> ·
+    <a href="https://t.me/onlydev_group">Telegram</a>
+  </p>
 
-## Download and install
+  <img src="https://raw.githubusercontent.com/ZeroOne-OS/.github/main/profile/assets/hero-mascot.webp" width="480" alt="ZeroOne's silver-haired anime mascot holding a phone">
+</div>
 
-Use the [Download Hub](https://zeroone-os.github.io/website/download/) to find
-the official build, release notes, and SHA-256 checksum for your device. Check
-the model and codename before downloading, and follow the instructions for
-that device. The [POCO F7 guide](https://zeroone-os.github.io/website/wiki/install/)
-covers installation and updates for `onyx`.
+## Install and update
 
-If you already run ZeroOne OS, check **Settings → System → System updates**.
-The [OTA repository](https://github.com/ZeroOne-OS/OTA/tree/zero-17) is the
-source for official update metadata and device changelogs.
+Find your device in the [Download Hub](https://zeroone-os.github.io/website/download/).
+Each listing includes the ROM, release notes, and a SHA-256 checksum. Match
+the device codename before following its installation instructions. The
+[POCO F7 guide](https://zeroone-os.github.io/website/wiki/install/) is for `onyx`.
 
-## Build and contribute
+Already using ZeroOne OS? Open **Settings → System → System updates**. The
+[OTA repo](https://github.com/ZeroOne-OS/OTA/tree/zero-17) contains the official
+update feed and device changelogs.
 
-- [Build guide](https://zeroone-os.github.io/website/wiki/build/) — set up a
-  Linux build environment and sync the [Android 17 manifest](https://github.com/ZeroOne-OS/android/tree/zero-17).
-  You'll need a compatible device tree and its dependencies to build for a specific phone.
-- [Repository map](https://zeroone-os.github.io/website/wiki/repositories/) —
-  find platform forks, system apps, and hardware repositories.
-- [Device bring-up](https://zeroone-os.github.io/website/wiki/device-bringup/) —
-  get started with a working LineageOS 24.0 device tree.
-- [Contributing](https://zeroone-os.github.io/website/wiki/contributing/) and
-  [bug reports](https://zeroone-os.github.io/website/wiki/bug-reports/) — find the
-  right branch, prepare a pull request, or report a reproducible issue.
+## What's in ZeroOne OS
+
+- **Zero Lock Studio** lets you change the lock-screen clock and preview wallpaper depth effects.
+- **ZeroDolby** adds equalizer profiles and audio settings.
+- **ZeroEngine** provides per-app performance controls on supported devices.
+- **Cloax** lets you lock or hide apps and restrict some controls while the phone is locked.
+
+Hardware-dependent features vary by device.
+
+## Build or contribute
+
+| I want to… | Start here |
+| --- | --- |
+| Build ZeroOne OS | [Build guide](https://zeroone-os.github.io/website/wiki/build/) · [Android 17 manifest](https://github.com/ZeroOne-OS/android/tree/zero-17) |
+| Bring up a device | [Device guide](https://zeroone-os.github.io/website/wiki/device-bringup/) · [Repository map](https://zeroone-os.github.io/website/wiki/repositories/) |
+| Send a change | [Contributing guide](https://zeroone-os.github.io/website/wiki/contributing/) |
+| Report a bug | [Bug reporting guide](https://zeroone-os.github.io/website/wiki/bug-reports/) |
 
 ## Credits
 
 ZeroOne OS is based on [LineageOS](https://github.com/LineageOS) and the Android
-Open Source Project. It also includes work from
-[AxionOS](https://github.com/AxionAOSP),
-[LMODroid](https://github.com/LMODroid),
-[DerpFest](https://github.com/DerpFest-AOSP),
-[Paranoid Android](https://github.com/AOSPA),
-[TheParasiteProject](https://github.com/TheParasiteProject),
-[Kieron Quinn](https://github.com/KieronQuinn), and
-[PixelOS](https://github.com/PixelOS-AOSP). See the
-[full credits](https://zeroone-os.github.io/website/about/#credits) and repository
-histories for attribution.
+Open Source Project. See the [full credits](https://zeroone-os.github.io/website/about/#credits)
+and each repository's history for authorship and attribution.
 
 Project lead: [Fakhri Adi Saputra](https://github.com/fakhrads).
