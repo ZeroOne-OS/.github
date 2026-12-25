@@ -29,7 +29,7 @@ update feed and device changelogs.
 ### Lock screen and system UI
 
 - **Zero Lock Studio** offers clock styles, live previews, and wallpaper depth effects processed on the device.
-- **Quick Settings** lets you change the tile layout and use separate panels for notifications and controls. System customization also includes fonts, icon packs, and status bar options.
+- **Quick Settings** comes in several panel styles, with your own tile layout and separate panels for notifications and controls. System customization also includes fonts, icon packs, and status bar options.
 - **ZeroOne Hub** brings together customization options, boot animations, system tools, and device changelogs.
 
 ### Home screen and multitasking
@@ -57,7 +57,7 @@ update feed and device changelogs.
 
 | I want to… | Start here |
 | --- | --- |
-| Build ZeroOne OS | [Build guide](https://zeroone-os.github.io/website/wiki/build/) · [Android manifest](https://github.com/ZeroOne-OS/android/tree/zero-17) |
+| Build ZeroOne OS | [Android manifest](https://github.com/ZeroOne-OS/android) · [Build guide](https://zeroone-os.github.io/website/wiki/build/) |
 | Bring up a device | [Device guide](https://zeroone-os.github.io/website/wiki/device-bringup/) · [Repository map](https://zeroone-os.github.io/website/wiki/repositories/) |
 | Send a change | [Contributing guide](https://zeroone-os.github.io/website/wiki/contributing/) |
 | Report a bug | [Bug reporting guide](https://zeroone-os.github.io/website/wiki/bug-reports/) |
